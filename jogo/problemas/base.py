@@ -8,9 +8,6 @@ def assinado(n):
 
 
 class Problema:
-    """Cada subclasse e um TIPO de problema e implementa montar().
-    montar() sorteia numeros e devolve o enunciado e a resposta (sempre inteira)."""
-
     categoria = "Problema"
 
     def __init__(self, sorteio=None):
