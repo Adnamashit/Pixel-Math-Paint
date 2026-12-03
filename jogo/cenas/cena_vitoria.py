@@ -27,8 +27,9 @@ class CenaVitoria(Cena):
         cor = ARCO_IRIS[(pyxel.frame_count // 3) % len(ARCO_IRIS)]
         texto_centralizado(14, "PARABENS!", cor)
         texto_centralizado(28, "Voce pintou todas as imagens!", 7)
-        for i, matriz in enumerate(self.matrizes):             # as 5 imagens lado a lado
-            desenhar_matriz(matriz, 4 + i * 50, 56, 3)
+        for i, matriz in enumerate(self.matrizes[:4]):
+            x = 16 + i * 56
+            desenhar_matriz(matriz, x, 56, 3)
         progresso = self.aplicativo.progresso
         texto_centralizado(120, f"Acertos: {progresso.acertos}   Erros: {progresso.erros}", 11)
         texto_centralizado(136, "Do basico ao Calculo I. Voce e demais!", 13)

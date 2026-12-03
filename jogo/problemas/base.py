@@ -1,15 +1,13 @@
+# NOVO: molde de todos os problemas de matematica.
 import random
 
 
 def assinado(n):
-    """formata um inteiro com sinal: 5 -> '+ 5', -3 -> '- 3'."""
+    """Formata um inteiro com sinal: 5 -> '+ 5', -3 -> '- 3'."""
     return f"+ {n}" if n >= 0 else f"- {-n}"
 
 
 class Problema:
-    """cada subclasse e um tipo de problema e implementa montar().
-    montar() sorteia numeros e devolve o enunciado e a resposta (sempre inteira)."""
-
     categoria = "Problema"
 
     def __init__(self, sorteio=None):
