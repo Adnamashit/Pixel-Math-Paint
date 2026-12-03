@@ -15,7 +15,7 @@ TAMANHO_CELULA = 10        # cada celula da matriz vira um quadrado de 10x10 pix
 TELA_X, TELA_Y = 8, 24     # canto superior esquerdo da grade na janela
 PAINEL_X = TELA_X + TAMANHO_GRADE * TAMANHO_CELULA + 8   # painel de cores, a direita da grade
 
-TOTAL_FASES = 5
+TOTAL_FASES = 4 
 ERROS_PARA_NOVO_PROBLEMA = 3   # depois de 3 erros na mesma cor, o problema e trocado
 
 ARCO_IRIS = [8, 9, 10, 11, 12, 14]   # cores da paleta do Pyxel usadas nos efeitos
