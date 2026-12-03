@@ -55,6 +55,11 @@ class CenaFase(Cena):
         if pyxel.btnp(pyxel.MOUSE_BUTTON_LEFT):
             self._tratar_clique(pyxel.mouse_x, pyxel.mouse_y)
 
+        # passar o mouse: pinta a célula que está embaixo do cursor
+        celula = self._celula_em(pyxel.mouse_x, pyxel.mouse_y)
+        if celula:
+            self._pintar(*celula)
+
     # Verifica onde o jogador clicou
     def _tratar_clique(self, mx, my):
 

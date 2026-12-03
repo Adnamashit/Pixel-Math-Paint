@@ -1,11 +1,9 @@
 # NOVO: salva e le o progresso do jogador em arquivo de TEXTO (sem banco de dados).
 import os
-from dataclasses import dataclass
 
 from jogo.configuracoes import TOTAL_FASES
 
 
-@dataclass
 class Progresso:
     fase_liberada: int = 1
     acertos: int = 0
@@ -16,7 +14,7 @@ class Progresso:
 class ArmazenamentoProgresso:
     def __init__(self, caminho):
         self.caminho = caminho
-
+        
     def carregar(self):
         try:
             dados = {}
