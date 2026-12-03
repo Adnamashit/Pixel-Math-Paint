@@ -1,9 +1,9 @@
 #fabrica de problemas kkkk
 import random
 
-from jogo.problemas import fase1, fase2, fase3, fase4, fase5
+from jogo.problemas import fase1, fase2, fase3, fase4
 
-TIPOS_POR_FASE = {1: fase1.TIPOS, 2: fase2.TIPOS, 3: fase3.TIPOS, 4: fase4.TIPOS, 5: fase5.TIPOS}
+TIPOS_POR_FASE = {1: fase1.TIPOS, 2: fase2.TIPOS, 3: fase3.TIPOS, 4: fase4.TIPOS}
 
 
 class FabricaProblemas:
