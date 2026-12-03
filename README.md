@@ -20,7 +20,6 @@ São **5 fases**, do básico ao Cálculo I:
 | 2 | Árvore  | Equação do 1º grau, raiz, regra de três, PA |
 | 3 | Foguete | Equação do 2º grau, determinante 2x2, Pitágoras, sistemas, logaritmo |
 | 4 | Planeta | Trigonometria, exponencial, limites, somatório, combinatória |
-| 5 | Robô    | Derivadas, integrais, limites, ponto de mínimo, regra da cadeia |
 
 Os números dos problemas são sorteados a cada partida e as respostas são sempre inteiras.
 Depois de 3 erros na mesma cor, o problema é trocado.
