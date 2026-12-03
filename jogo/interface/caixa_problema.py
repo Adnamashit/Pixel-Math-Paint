@@ -28,6 +28,14 @@ class CaixaProblema:
         self.erros_seguidos = 0
         self.tempo_acerto = 0       # frames mostrando "Correto!" antes de fechar
         self.botao_voltar = Botao(CAIXA_X + CAIXA_LARGURA - 62, CAIXA_Y + 104, 54, 14, "Voltar", ao_fechar)
+        self.botao_pular = Botao(
+            CAIXA_X + 10,
+            CAIXA_Y + 104,
+            80,
+            14,
+            "Pular fase",
+            self.ao_acertar
+        )
 
     def atualizar(self):
         if self.tempo_acerto > 0:                    # acertou: espera um pouco e fecha
@@ -38,6 +46,8 @@ class CaixaProblema:
         if self.tremor > 0:
             self.tremor -= 1
         if self.botao_voltar.atualizar():
+            return
+        if self.botao_pular.atualizar():
             return
         if pyxel.btnp(pyxel.KEY_ESCAPE):
             self.ao_fechar()
@@ -90,5 +100,9 @@ class CaixaProblema:
         pyxel.text(x + 18 + largura_texto("Resposta: "), y + 85, self.texto + cursor, 10)
         pyxel.text(x + 12, y + 108, self.mensagem, self.cor_mensagem)
         pyxel.text(x + 12, y + 124, "ENTER confirma | ESC volta", 13)
+  
         self.botao_voltar.x = x + CAIXA_LARGURA - 62
+        self.botao_pular.x = x + 12
+
         self.botao_voltar.desenhar()
+        self.botao_pular.desenhar()

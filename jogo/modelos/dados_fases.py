@@ -107,25 +107,6 @@ FASES = [
         "................",
         "................",
     ), {"O": 9, "Y": 10, "L": 13, "D": 4}),
-
-    InfoFase(5, "Robo", "Calculo I", (
-        ".......YY.......",
-        ".......DD.......",
-        "..DDDDDDDDDDDD..",
-        "..DGGGGGGGGGGD..",
-        "..DGBBGGGGBBGD..",
-        "..DGBBGGGGBBGD..",
-        "..DGGGGGGGGGGD..",
-        "..DGRRRRRRRRGD..",
-        "..DDDDDDDDDDDD..",
-        "......DGGD......",
-        "...DDDDDDDDDD...",
-        ".DDGGGGGGGGGGDD.",
-        ".DGGGYYYYYYGGGD.",
-        ".DDGGGGGGGGGGDD.",
-        "...DDDDDDDDDD...",
-        "..DDD......DDD..",
-    ), {"Y": 10, "D": 5, "G": 6, "B": 12, "R": 8}),
 ]
 
 # Confere todas as fases assim que o arquivo e carregado.
