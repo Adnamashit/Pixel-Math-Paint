@@ -1,4 +1,4 @@
-# NOVO: a Fabrica escolhe quais problemas aparecem em cada fase.
+#fabrica de problemas kkkk
 import random
 
 from jogo.problemas import fase1, fase2, fase3, fase4, fase5

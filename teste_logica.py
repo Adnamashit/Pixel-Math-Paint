@@ -1,5 +1,5 @@
-# Testa a LOGICA do jogo sem abrir janela (nao usa o Pyxel).
-# Rode com:  py teste_logica.py
+#só pra testar a logica (já que não consigo abrir o pyxel)
+
 from jogo.modelos.dados_fases import FASES
 from jogo.modelos.matriz import Matriz
 from jogo.modelos.pintura import Pintura
@@ -12,7 +12,7 @@ print("Matriz ok")
 
 for fase in FASES:
     p = Pintura(fase)
-    assert not p.pode_pintar(3, 3)                    # cor ainda bloqueada
+    assert not p.pode_pintar(3, 3)              
     for cor in p.cores:
         p.liberar(cor)
     for l, c, cor in list(p.solucao.celulas()):
